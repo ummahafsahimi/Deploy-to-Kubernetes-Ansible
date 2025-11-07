@@ -1,0 +1,11 @@
+# local tf directory
+.terraform/*
+
+# tf state files
+*.tfstate*
+
+# tf variable files
+*.tfvars
+
+# unknown
+*.vsix

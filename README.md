@@ -1,3 +1,3 @@
 ## capstone2-Ansible-EKS-deployment-automate
 
-**Check Branch: k8s**
+**Check Branch: deploy-to-k8s**

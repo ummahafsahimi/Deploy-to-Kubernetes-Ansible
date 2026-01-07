@@ -1,5 +1,5 @@
 # local tf directory
-.terraform/*
+.terraform/
 
 # tf state files
 *.tfstate*
@@ -9,3 +9,6 @@
 
 # unknown
 *.vsix
+
+README.md
+.idea/

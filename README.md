@@ -1,8 +1,9 @@
 
 ## Ansible Capstone Project- Deploying application to kubernetes (EKS cluster)
 
-I configured an AWS EKS cluster using Ansible.
-An Nginx deployment and service were then deployed to the cluster through an Ansible playbook.
+First EKS Cluster and VPCS have been created using IaC (Terraform) [Check Terraform provisioning files in the eks BRANCH in this repo].
+Then, I configured that AWS EKS cluster using Ansible. An Nginx deployment and service have been deployed to the cluster
+through an Ansible playbook.
 
 
 ## Technologies I have used here:

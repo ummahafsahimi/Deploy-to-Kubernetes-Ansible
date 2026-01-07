@@ -1,8 +1,5 @@
 
-
-**Branch- deploy-to-k8s**
-
-## capstone2-Ansible-EKS-deployment-automate
+## Ansible Capstone Project- Deploying application to kubernetes (EKS cluster)
 
 I configured an AWS EKS cluster using Ansible.
 An Nginx deployment and service were then deployed to the cluster through an Ansible playbook.
